@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://hongdae-shirts-note.best-hapjeong-pub.xyz/sitemap.xml
+Sitemap: https://hongdae-shirts-note.best-hapjeong-pub.xyz/sitemap-pages.xml
